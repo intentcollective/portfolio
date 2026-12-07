@@ -808,6 +808,7 @@ figcaption {
 @font-face { font-family: "Specimen Montserrat"; src: url("../fonts/specimens/montserrat.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Noto Sans"; src: url("../fonts/specimens/noto-sans.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Alegreya"; src: url("../fonts/specimens/alegreya.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Noto Serif"; src: url("../fonts/specimens/noto-serif.woff2") format("woff2"); font-display: swap; }
 .type-table .type-spec { font-size: var(--fs-body); line-height: 1.2; }
 .type-spec--eb-garamond { font-family: "Specimen EB Garamond", var(--font); }
 .type-spec--cardo { font-family: "Specimen Cardo", var(--font); }
@@ -825,6 +826,7 @@ figcaption {
 .type-spec--fira-sans { font-family: "Specimen Fira Sans", var(--font); }
 .type-spec--overpass { font-family: "Specimen Overpass", var(--font); }
 .type-spec--montserrat { font-family: "Specimen Montserrat", var(--font); }
+.type-spec--noto-serif { font-family: "Specimen Noto Serif", var(--font); }
 .type-spec--noto-sans { font-family: "Specimen Noto Sans", var(--font); }
 .type-spec--alegreya { font-family: "Specimen Alegreya", var(--font); }
 .guide-note { padding-left: var(--s4); border-left: 2px solid var(--accent); color: var(--muted); }
