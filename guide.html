@@ -10,7 +10,7 @@
 <meta name="description" content="The process and principles behind this example portfolio.">
 <link rel="preload" href="fonts/DMSans-Roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=2026-11-26">
+<link rel="stylesheet" href="css/style.css?v=2026-12-06">
 </head>
 <body data-page="guide">
 
@@ -22,15 +22,16 @@
   <nav class="guide-toc" aria-label="Guide contents">
     <a href="#start">Start here</a>
     <a href="#system">1. One identity system</a>
-    <a href="#literacy">2. Tools and design literacy</a>
-    <a href="#reader">3. Know your audience</a>
-    <a href="#choose">4. Choose the work</a>
-    <a href="#story">5. Tell each story</a>
-    <a href="#principles">6. The website</a>
+    <a href="#foundation">2. The foundation</a>
+    <a href="#literacy">3. Tools and design literacy</a>
+    <a href="#reader">4. Know your audience</a>
+    <a href="#choose">5. Choose the work</a>
+    <a href="#story">6. Tell each story</a>
     <a href="#resume">7. The stationery system</a>
     <a href="#build">8. The PDF portfolio</a>
-    <a href="#linkedin">9. LinkedIn</a>
-    <a href="#checklist">10. Your checklist</a>
+    <a href="#principles">9. The website</a>
+    <a href="#linkedin">10. LinkedIn</a>
+    <a href="#checklist">11. Your checklist</a>
     <a href="#stella">Where is Stella?</a>
   </nav>
 
@@ -62,8 +63,82 @@
   </section>
 
   <!-- ===================================================== -->
+  <section class="guide-section" id="foundation">
+    <h2>2. The foundation</h2>
+    <div>
+      <p>Every identity system rests on three decisions, a <strong>typeface</strong>, a set of <strong>paragraph styles</strong>, and a <strong>grid</strong>. Make them before you design a single page, then build every piece from them.</p>
+
+      <h3>Typeface</h3>
+      <p>Choose one typeface that serves both your brand and your reader. As brand, it is the voice of your name and the first sign of personality through system. As experience, it has to read clearly at small sizes on paper and on a phone, with every weight your hierarchy needs.</p>
+      <p>Choose a typeface proven over time. A face that has carried books, newspapers, and signs for generations has earned its place. A free font found by scrolling has not.</p>
+      <p>It also has to work in print and on the web. A font from Adobe Fonts works on a website only through Adobe’s link, and only while your subscription lasts. When your student account ends, your site loses its type. Download your typeface from Google Fonts instead. Install the files for InDesign and host the same files on your site, so your resume, PDF, and website all share one font.</p>
+      <p>For a print only project, the original cut is highly recommended. The list below is for this class, where one typeface has to work across print and screen.</p>
+      <p>Every typeface below is free, open source, and available on both Adobe Fonts and Google Fonts. They are not the original cuts. Each is a revival or a close relative of a classic in the Essential Typography Guide, drawn by a different hand and relatively equivalent in structure and spirit. Compare it with the original before you commit.</p>
+      <div class="type-table-wrap">
+      <table class="type-table">
+        <thead><tr><th scope="col">Original</th><th scope="col">Adobe Fonts</th><th scope="col">Google Fonts</th><th scope="col">Download</th></tr></thead>
+        <tbody>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Garalde / Old Style Serif</th></tr>
+          <tr><td>Garamond</td><td>EB Garamond</td><td class="type-spec type-spec--eb-garamond">EB Garamond</td><td><a href="https://fonts.google.com/specimen/EB+Garamond" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Bembo</td><td>Cardo</td><td class="type-spec type-spec--cardo">Cardo</td><td><a href="https://fonts.google.com/specimen/Cardo" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Caslon</td><td>Libre Caslon Text</td><td class="type-spec type-spec--libre-caslon-text">Libre Caslon Text</td><td><a href="https://fonts.google.com/specimen/Libre+Caslon+Text" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Goudy Old Style</td><td>OFL Sorts Mill Goudy</td><td class="type-spec type-spec--sorts-mill-goudy">Sorts Mill Goudy</td><td><a href="https://fonts.google.com/specimen/Sorts+Mill+Goudy" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Century Old Style</td><td>Old Standard</td><td class="type-spec type-spec--old-standard-tt">Old Standard TT</td><td><a href="https://fonts.google.com/specimen/Old+Standard+TT" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Glyphic / Old Style Serif</th></tr>
+          <tr><td>Trajan</td><td>Cinzel</td><td class="type-spec type-spec--cinzel">Cinzel</td><td><a href="https://fonts.google.com/specimen/Cinzel" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Transitional Serif</th></tr>
+          <tr><td>Times</td><td>Tinos</td><td class="type-spec type-spec--tinos">Tinos</td><td><a href="https://fonts.google.com/specimen/Tinos" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Modern / Didone Serif</th></tr>
+          <tr><td>Bodoni</td><td>Bodoni Moda</td><td class="type-spec type-spec--bodoni-moda">Bodoni Moda</td><td><a href="https://fonts.google.com/specimen/Bodoni+Moda" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Bodoni</td><td>Libre Bodoni</td><td class="type-spec type-spec--libre-bodoni">Libre Bodoni</td><td><a href="https://fonts.google.com/specimen/Libre+Bodoni" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Slab Serif / Egyptian</th></tr>
+          <tr><td>Courier</td><td>Courier Prime</td><td class="type-spec type-spec--courier-prime">Courier Prime</td><td><a href="https://fonts.google.com/specimen/Courier+Prime" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Grotesque Sans Serif</th></tr>
+          <tr><td>Franklin Gothic</td><td>Libre Franklin</td><td class="type-spec type-spec--libre-franklin">Libre Franklin</td><td><a href="https://fonts.google.com/specimen/Libre+Franklin" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Neo-Grotesque Sans Serif</th></tr>
+          <tr><td>Roboto</td><td>Roboto</td><td class="type-spec type-spec--roboto">Roboto</td><td><a href="https://fonts.google.com/specimen/Roboto" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Inter</td><td>Inter</td><td class="type-spec type-spec--inter">Inter</td><td><a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Humanistic Grotesque Sans Serif</th></tr>
+          <tr><td>Meta</td><td>Fira Sans</td><td class="type-spec type-spec--fira-sans">Fira Sans</td><td><a href="https://fonts.google.com/specimen/Fira+Sans" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Industrial Grotesque Sans Serif</th></tr>
+          <tr><td>Interstate</td><td>Overpass</td><td class="type-spec type-spec--overpass">Overpass</td><td><a href="https://fonts.google.com/specimen/Overpass" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Geometric Grotesque Sans Serif</th></tr>
+          <tr><td>Gotham</td><td>Montserrat</td><td class="type-spec type-spec--montserrat">Montserrat</td><td><a href="https://fonts.google.com/specimen/Montserrat" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>DM Sans</td><td>DM Sans</td><td class="type-spec">DM Sans</td><td><a href="https://fonts.google.com/specimen/DM+Sans" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr class="type-table__cat"><th colspan="4" scope="rowgroup">Contemporary</th></tr>
+          <tr><td>Noto Sans</td><td>Noto Sans</td><td class="type-spec type-spec--noto-sans">Noto Sans</td><td><a href="https://fonts.google.com/specimen/Noto+Sans" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+          <tr><td>Alegreya</td><td>Alegreya</td><td class="type-spec type-spec--alegreya">Alegreya</td><td><a href="https://fonts.google.com/specimen/Alegreya" target="_blank" rel="noopener">Google Fonts</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="guide-note">If you already work with a classic cut in print, such as Adobe Garamond, its Google revival, EB Garamond, is close enough for your site. Never set the two side by side.</p>
+      <p>Some classics have no free equivalent on both platforms, including Helvetica, Univers, Akzidenz Grotesk, Gill Sans, Optima, Futura, DIN, and Avenir. Don’t go looking for a free look-alike. Choose from this list.</p>
+
+      <h3>Paragraph styles</h3>
+      <p>Define a small set of styles, each with one job. Body, caption, heading, and a few more. Set the size, leading, weight, and the space before and after for each. A new style needs a new job, not a new mood. Build hierarchy from size, position, and weight before adding anything else.</p>
+      <p>Build them as paragraph styles in InDesign and as CSS on your site, with the same names in both. The numbers change between paper and screen. The hierarchy never does.</p>
+      <p>Keep lines to a comfortable length, roughly 45 to 75 characters. Robert Bringhurst calls 66 ideal. Longer lines tire the eye, and shorter lines break the rhythm of reading.</p>
+
+      <h3>Grid</h3>
+      <p>Choose a grid and commit to it. When every element starts on a column line, the page feels ordered before anyone can say why. How many columns, and how wide, is your decision. Then check it on a phone as carefully as on a laptop. A grid that holds on only one screen is not a system.</p>
+      <p>Take every distance from one consistent scale. Few people will measure it, but everyone feels the calm and order. Space separates. Lines divide only what truly needs dividing.</p>
+      <p>The grid never left digital design. The page did. Now that AI removes the technical cost, there is no excuse left for layouts that don’t come from a real system of proportion, measure, and hierarchy.</p>
+      <p class="guide-note">Responsive grids have been standard on the web since Bootstrap in 2012, and CSS Grid has worked in every major browser since 2017.</p>
+
+      <h3>Build in this order</h3>
+      <p>Each piece carries the system forward and adds one layer.</p>
+      <ol class="guide-steps">
+        <li><strong>Resume and cover letter.</strong> Choose your typeface and set your paragraph styles on a simple grid. A dense single page is the hardest test of your type. If it works here, it works anywhere.</li>
+        <li><strong>PDF portfolio.</strong> Carry the same type and styles forward, and grow the grid into a page system with parent pages and page numbers. Your projects are written, photographed, and laid out before you build a site.</li>
+        <li><strong>Website.</strong> Turn your paragraph styles into CSS and your grid into a responsive grid, then build from finished content and a tested system.</li>
+      </ol>
+      <p>Open your LinkedIn account on day one, because connections take the whole quarter, and finish its content last. Print your business card last too, once nothing will change.</p>
+    </div>
+  </section>
+
+  <!-- ===================================================== -->
   <section class="guide-section" id="literacy">
-    <h2>2. Tools and design literacy</h2>
+    <h2>3. Tools and design literacy</h2>
     <div>
       <p>Knowing how a website is built, the proper, traditional way, is part of your design literacy. HTML, CSS, JavaScript, wireframes, and Figma all matter. Use this project to raise your web design skills as far as you can.</p>
 
@@ -99,7 +174,7 @@
 
   <!-- ===================================================== -->
   <section class="guide-section" id="reader">
-    <h2>3. Know your audience</h2>
+    <h2>4. Know your audience</h2>
     <div>
       <h3>You are an applicant</h3>
       <p>A portfolio site for an emerging designer is evidence of your capability and experience, made for people deciding whether to hire you for an entry-level role on their design team.</p>
@@ -112,7 +187,7 @@
       <h3>Information first</h3>
       <p>Every page should answer a reviewer’s question about your work. Save the rest for your personal Instagram. Whimsical script type, decorative embellishment, and that kick-ass bouldering or windsurfing photo have no place here.</p>
       <p>Treat the About page as a formal cover letter. Say what role you are applying for, what you bring to a team, and when you are available. Leave a little room at the end for life outside design, a line or two that shows who you are. This is your general letter. Every letter you send is tailored, covered in chapter 7.</p>
-      <p>Let your work speak for you. In the US, professional resumes and portfolio sites leave out personal photos, so reviewers focus on what you make and the hiring decision stays about your skill. Some countries still expect a photo on a resume, so check the norm wherever you apply. LinkedIn is the one exception, covered in chapter 9.</p>
+      <p>Let your work speak for you. In the US, professional resumes and portfolio sites leave out personal photos, so reviewers focus on what you make and the hiring decision stays about your skill. Some countries still expect a photo on a resume, so check the norm wherever you apply. LinkedIn is the one exception, covered in chapter 10.</p>
 
       <h3>The first minute</h3>
       <p>Most reviewers decide in less than a minute whether to look closer. In that minute they want to see three things. Strong work, how you think, and how to reach you. Everything on this site follows from that. The work starts on the first screen. Every project opens with a concise and precise design brief. Email, resume, and LinkedIn are always one click away from any page.</p>
@@ -121,7 +196,7 @@
 
   <!-- ===================================================== -->
   <section class="guide-section" id="choose">
-    <h2>4. Choose the work</h2>
+    <h2>5. Choose the work</h2>
     <div>
       <ul class="dots">
         <li><strong>Ten to twelve projects.</strong> Reviewers won’t look at all of them, but the number still matters. It shows how much you can do. Every one has to be finished and strong.</li>
@@ -135,7 +210,7 @@
 
   <!-- ===================================================== -->
   <section class="guide-section" id="story">
-    <h2>5. Tell each story</h2>
+    <h2>6. Tell each story</h2>
     <div>
       <h3>Prove it’s yours</h3>
       <p>In the age of AI, anyone can produce a polished image in seconds. That makes it harder, and more important, to prove your design literacy. Show what only a designer can show. Your strategy, your intent, how you write a brief, and a process you can repeat as a method.</p>
@@ -156,50 +231,6 @@
         <li><strong>The reflection.</strong> What worked, and what you would do differently.</li>
       </ol>
       <p>The PDF tells the same story in less space. Keep the design brief, the details, the idea, and the strongest images. Cut the development to one or two moments, and leave the reflection to the website.</p>
-    </div>
-  </section>
-
-  <!-- ===================================================== -->
-  <section class="guide-section" id="principles">
-    <h2>6. The website</h2>
-    <div>
-      <p>Your portfolio is a design project, and it deserves the same care as your work.</p>
-      <ul class="dots">
-        <li><strong>The work is the hero.</strong> The interface stays quiet so your projects can speak.</li>
-        <li><strong>One system, everywhere.</strong> The same type, grid, and rhythm on every page.</li>
-        <li><strong>Expressive in the work, restrained in the frame.</strong> Your voice comes through your projects, your writing, and thoughtful interaction, not through decoration.</li>
-        <li><strong>Easy to navigate.</strong> No one should have to figure out your site before seeing your work.</li>
-      </ul>
-      <p>The principles below apply to every touch point, your resume and PDF as much as your site. They are principles, not a style. Every one of them can be met with a look completely different from this example. Yours should be.</p>
-
-      <h3>Grid</h3>
-      <p>Choose a grid and commit to it. When every element starts on a column line, the page feels ordered before anyone can say why. How many columns, and how wide, is your decision. Then check it on a phone as carefully as on a laptop. A grid that holds on only one screen is not a system.</p>
-      <p>The grid never left digital design. The page did. Now that AI removes the technical cost, there is no excuse left for layouts that don’t come from a real system of proportion, measure, and hierarchy.</p>
-      <p class="guide-note">Responsive grids have been standard on the web since Bootstrap in 2012, and CSS Grid has worked in every major browser since 2017.</p>
-
-      <h3>Measure</h3>
-      <p>Keep lines to a comfortable length, roughly 45 to 75 characters. Robert Bringhurst calls 66 ideal. Longer lines tire the eye, and shorter lines break the rhythm of reading.</p>
-
-      <h3>Type</h3>
-      <p>Use a small set of sizes and give each one a job. A new size needs a new job, not a new mood. Build hierarchy from size, position, and weight before adding anything else.</p>
-
-      <h3>Space</h3>
-      <p>Take every distance from one consistent scale. Few people will measure it, but everyone feels the calm and order. Space separates. Lines divide only what truly needs dividing.</p>
-
-      <h3>Alignment</h3>
-      <p>Decide on one system of alignment and hold it everywhere. Running text reads best flush left, because the eye has one place to start every line.</p>
-
-      <h3>Color</h3>
-      <p>Give every color a job. Color used for decoration competes with your work, and your work should always win.</p>
-
-      <h3>Images</h3>
-      <p>Show the work large and crop it with care. Compress your files, because a slow site loses reviewers before the first image appears.</p>
-
-      <h3>Photography</h3>
-      <p>Your photos are how people experience your design. Shoot every project in good light, in a considered setting, with a deliberate composition. A strong project in a weak photo looks like a weak project.</p>
-
-      <h3>Motion</h3>
-      <p>If you use motion, give it a purpose. One memorable movement is better than many. Always respect visitors who turn motion off.</p>
     </div>
   </section>
 
@@ -251,8 +282,38 @@
   </section>
 
   <!-- ===================================================== -->
+  <section class="guide-section" id="principles">
+    <h2>9. The website</h2>
+    <div>
+      <p>Your portfolio is a design project, and it deserves the same care as your work.</p>
+      <ul class="dots">
+        <li><strong>The work is the hero.</strong> The interface stays quiet so your projects can speak.</li>
+        <li><strong>One system, everywhere.</strong> The same type, grid, and rhythm on every page.</li>
+        <li><strong>Expressive in the work, restrained in the frame.</strong> Your voice comes through your projects, your writing, and thoughtful interaction, not through decoration.</li>
+        <li><strong>Easy to navigate.</strong> No one should have to figure out your site before seeing your work.</li>
+      </ul>
+      <p>Your foundation from chapter 2 carries straight into your site. The principles below finish the system on screen. They are principles, not a style. Every one of them can be met with a look completely different from this example. Yours should be.</p>
+
+      <h3>Alignment</h3>
+      <p>Decide on one system of alignment and hold it everywhere. Running text reads best flush left, because the eye has one place to start every line.</p>
+
+      <h3>Color</h3>
+      <p>Give every color a job. Color used for decoration competes with your work, and your work should always win.</p>
+
+      <h3>Images</h3>
+      <p>Show the work large and crop it with care. Compress your files, because a slow site loses reviewers before the first image appears.</p>
+
+      <h3>Photography</h3>
+      <p>Your photos are how people experience your design. Shoot every project in good light, in a considered setting, with a deliberate composition. A strong project in a weak photo looks like a weak project.</p>
+
+      <h3>Motion</h3>
+      <p>If you use motion, give it a purpose. One memorable movement is better than many. Always respect visitors who turn motion off.</p>
+    </div>
+  </section>
+
+  <!-- ===================================================== -->
   <section class="guide-section" id="linkedin">
-    <h2>9. LinkedIn</h2>
+    <h2>10. LinkedIn</h2>
     <div>
       <p>LinkedIn is your public resume and the place where your professional network lives. If you don’t have an account, make one now.</p>
       <ul class="dots">
@@ -270,7 +331,7 @@
        To add an item, copy a line and give it a new data-check.
        ===================================================== -->
   <section class="guide-section" id="checklist">
-    <h2>10. Your checklist</h2>
+    <h2>11. Your checklist</h2>
     <div class="checklist">
       <p>Check things off as you go. Your progress is saved in this browser.</p>
       <div class="checklist__group">
@@ -280,33 +341,34 @@
         </ul>
       </div>
       <div class="checklist__group">
-        <h3><a href="#literacy">2. Tools and design literacy</a></h3>
+        <h3><a href="#foundation">2. The foundation</a></h3>
+        <ul class="checklist__items">
+          <li><label><input type="checkbox" data-check="cf-1"> <span>One typeface from the list, the same files in InDesign and on your site</span></label></li>
+          <li><label><input type="checkbox" data-check="cf-2"> <span>Your paragraph styles carry the same names in InDesign and CSS</span></label></li>
+        </ul>
+      </div>
+      <div class="checklist__group">
+        <h3><a href="#literacy">3. Tools and design literacy</a></h3>
         <ul class="checklist__items">
           <li><label><input type="checkbox" data-check="c2-1"> <span>Your site is live on GitHub Pages at your own domain</span></label></li>
         </ul>
       </div>
       <div class="checklist__group">
-        <h3><a href="#reader">3. Know your audience</a></h3>
+        <h3><a href="#reader">4. Know your audience</a></h3>
         <ul class="checklist__items">
           <li><label><input type="checkbox" data-check="c3-1"> <span>The About page reads as a cover letter, with no bouldering photos</span></label></li>
         </ul>
       </div>
       <div class="checklist__group">
-        <h3><a href="#choose">4. Choose the work</a></h3>
+        <h3><a href="#choose">5. Choose the work</a></h3>
         <ul class="checklist__items">
           <li><label><input type="checkbox" data-check="c4-1"> <span>Ten to twelve finished projects, strongest first</span></label></li>
         </ul>
       </div>
       <div class="checklist__group">
-        <h3><a href="#story">5. Tell each story</a></h3>
+        <h3><a href="#story">6. Tell each story</a></h3>
         <ul class="checklist__items">
           <li><label><input type="checkbox" data-check="c5-1"> <span>Every project opens with a concise and precise design brief</span></label></li>
-        </ul>
-      </div>
-      <div class="checklist__group">
-        <h3><a href="#principles">6. The website</a></h3>
-        <ul class="checklist__items">
-          <li><label><input type="checkbox" data-check="c6-1"> <span>Every project photographed well, and the site checked on a real phone</span></label></li>
         </ul>
       </div>
       <div class="checklist__group">
@@ -323,7 +385,13 @@
         </ul>
       </div>
       <div class="checklist__group">
-        <h3><a href="#linkedin">9. LinkedIn</a></h3>
+        <h3><a href="#principles">9. The website</a></h3>
+        <ul class="checklist__items">
+          <li><label><input type="checkbox" data-check="c6-1"> <span>Every project photographed well, and the site checked on a real phone</span></label></li>
+        </ul>
+      </div>
+      <div class="checklist__group">
+        <h3><a href="#linkedin">10. LinkedIn</a></h3>
         <ul class="checklist__items">
           <li><label><input type="checkbox" data-check="c9-1"> <span>You’ve joined the SCAD Atlanta alumni network</span></label></li>
           <li><label><input type="checkbox" data-check="c9-2"> <span>You’re on your way to 500 connections</span></label></li>

@@ -779,6 +779,54 @@ figcaption {
   line-height: 1.5;
   color: #d8d8d4;
 }
+/* The typeface table in chapter 2. A heavier rule opens each category. */
+.type-table-wrap { overflow-x: auto; margin: var(--s5) 0; }
+.type-table { width: 100%; border-collapse: collapse; font-size: var(--fs-label); line-height: 1.4; }
+.type-table th, .type-table td { text-align: left; vertical-align: top; padding: var(--s2) var(--s3) var(--s2) 0; }
+.type-table thead th { font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--line); }
+.type-table td { border-top: 1px solid var(--line); }
+.type-table tr.type-table__cat th { font-weight: 500; color: var(--fg); padding-top: var(--s5); border-top: 2px solid var(--muted); }
+.type-table thead + tbody tr.type-table__cat:first-child th { border-top: 0; }
+
+/* Each Google Fonts name is set in its own face. The files hold only
+   the letters of the name, so all of them weigh less than one photo. */
+@font-face { font-family: "Specimen EB Garamond"; src: url("../fonts/specimens/eb-garamond.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Cardo"; src: url("../fonts/specimens/cardo.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Libre Caslon Text"; src: url("../fonts/specimens/libre-caslon-text.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Sorts Mill Goudy"; src: url("../fonts/specimens/sorts-mill-goudy.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Old Standard TT"; src: url("../fonts/specimens/old-standard-tt.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Cinzel"; src: url("../fonts/specimens/cinzel.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Tinos"; src: url("../fonts/specimens/tinos.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Bodoni Moda"; src: url("../fonts/specimens/bodoni-moda.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Libre Bodoni"; src: url("../fonts/specimens/libre-bodoni.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Courier Prime"; src: url("../fonts/specimens/courier-prime.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Libre Franklin"; src: url("../fonts/specimens/libre-franklin.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Roboto"; src: url("../fonts/specimens/roboto.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Inter"; src: url("../fonts/specimens/inter.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Fira Sans"; src: url("../fonts/specimens/fira-sans.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Overpass"; src: url("../fonts/specimens/overpass.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Montserrat"; src: url("../fonts/specimens/montserrat.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Noto Sans"; src: url("../fonts/specimens/noto-sans.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Alegreya"; src: url("../fonts/specimens/alegreya.woff2") format("woff2"); font-display: swap; }
+.type-table .type-spec { font-size: var(--fs-body); line-height: 1.2; }
+.type-spec--eb-garamond { font-family: "Specimen EB Garamond", var(--font); }
+.type-spec--cardo { font-family: "Specimen Cardo", var(--font); }
+.type-spec--libre-caslon-text { font-family: "Specimen Libre Caslon Text", var(--font); }
+.type-spec--sorts-mill-goudy { font-family: "Specimen Sorts Mill Goudy", var(--font); }
+.type-spec--old-standard-tt { font-family: "Specimen Old Standard TT", var(--font); }
+.type-spec--cinzel { font-family: "Specimen Cinzel", var(--font); }
+.type-spec--tinos { font-family: "Specimen Tinos", var(--font); }
+.type-spec--bodoni-moda { font-family: "Specimen Bodoni Moda", var(--font); }
+.type-spec--libre-bodoni { font-family: "Specimen Libre Bodoni", var(--font); }
+.type-spec--courier-prime { font-family: "Specimen Courier Prime", var(--font); }
+.type-spec--libre-franklin { font-family: "Specimen Libre Franklin", var(--font); }
+.type-spec--roboto { font-family: "Specimen Roboto", var(--font); }
+.type-spec--inter { font-family: "Specimen Inter", var(--font); }
+.type-spec--fira-sans { font-family: "Specimen Fira Sans", var(--font); }
+.type-spec--overpass { font-family: "Specimen Overpass", var(--font); }
+.type-spec--montserrat { font-family: "Specimen Montserrat", var(--font); }
+.type-spec--noto-sans { font-family: "Specimen Noto Sans", var(--font); }
+.type-spec--alegreya { font-family: "Specimen Alegreya", var(--font); }
 .guide-note { padding-left: var(--s4); border-left: 2px solid var(--accent); color: var(--muted); }
 .guide-alert { color: var(--accent); }
 
