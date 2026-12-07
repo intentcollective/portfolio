@@ -16,25 +16,26 @@
 
 /* ---------- Fonts ----------
    The font files live in /fonts so the site works offline
-   and does not depend on another company's server. They are
-   the same files the Intent Collective site uses.
+   and does not depend on another company's server.
+   Inter is the neutral default of digital interfaces, so the
+   example reads as a structure, not a personal type choice.
    "font-weight: 400 700" means one variable file covers
    every weight from regular to bold. The file also holds
-   DM Sans's optical sizes, so big headlines automatically
+   Inter's optical sizes, so big headlines automatically
    get the cut drawn for display, which is already tight.
    Large type therefore needs only light negative tracking.
-   ss01 gives the traditional teardrop quotes, apostrophe
-   and comma (turned on in body below). */
+   Inter's default quotes and apostrophes are already the
+   real curly ones, so no stylistic set is needed. */
 @font-face {
-  font-family: "DM Sans";
-  src: url("../fonts/DMSans-Roman.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("../fonts/Inter-Roman.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "DM Sans";
-  src: url("../fonts/DMSans-Italic.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("../fonts/Inter-Italic.woff2") format("woff2");
   font-weight: 400 700;
   font-style: italic;
   font-display: swap;
@@ -62,7 +63,7 @@
        hero           the home page headline only
      clamp(MIN, PREFERRED, MAX) grows with the window width
      (vw is 1% of it) but never past MIN or MAX. */
-  --font: "DM Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --fs-label: 13px;
   --fs-body: 16px;
   --fs-large: 18px;
@@ -128,7 +129,6 @@ body {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font);
-  font-feature-settings: "ss01" 1;
   font-size: var(--fs-body);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -802,6 +802,7 @@ figcaption {
 @font-face { font-family: "Specimen Courier Prime"; src: url("../fonts/specimens/courier-prime.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Libre Franklin"; src: url("../fonts/specimens/libre-franklin.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Roboto"; src: url("../fonts/specimens/roboto.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen DM Sans"; src: url("../fonts/specimens/dm-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "Specimen Inter"; src: url("../fonts/specimens/inter.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Fira Sans"; src: url("../fonts/specimens/fira-sans.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Overpass"; src: url("../fonts/specimens/overpass.woff2") format("woff2"); font-display: swap; }
@@ -822,6 +823,7 @@ figcaption {
 .type-spec--courier-prime { font-family: "Specimen Courier Prime", var(--font); }
 .type-spec--libre-franklin { font-family: "Specimen Libre Franklin", var(--font); }
 .type-spec--roboto { font-family: "Specimen Roboto", var(--font); }
+.type-spec--dm-sans { font-family: "Specimen DM Sans", var(--font); }
 .type-spec--inter { font-family: "Specimen Inter", var(--font); }
 .type-spec--fira-sans { font-family: "Specimen Fira Sans", var(--font); }
 .type-spec--overpass { font-family: "Specimen Overpass", var(--font); }
