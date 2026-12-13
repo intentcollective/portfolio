@@ -301,6 +301,9 @@ p, li { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; }
 .site-footer a:hover { color: var(--fg); }
 /* Only the © turns the @’s gold, and only under the pointer, so the hidden page stays hard to find. */
 .site-footer .copy-mark:hover { color: var(--gold); }
+/* An invisible 44 px tap area around the © for fingers. It rises from the line into the empty space above, so it never reaches the footer links below it on phones, and the © looks the same. */
+.site-footer .copy-mark { position: relative; }
+.site-footer .copy-mark::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 44px; height: 44px; transform: translateX(-50%); }
 @media screen and (max-width: 640px) {
   .site-footer p, .site-footer nav { grid-column: 1 / -1; }
 }
