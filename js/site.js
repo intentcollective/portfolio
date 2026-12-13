@@ -157,7 +157,7 @@ const Site = {
     if (s.showGuideLink) links.push(`<a href="guide.html">Portfolio guide</a>`);
     footer.innerHTML = `
       <div class="wrap"><div class="cols">
-        <p>${s.colophon ? `<a href="${esc(s.colophon)}">` : ""}<span class="copy-mark">&copy;</span> ${new Date().getFullYear()} ${esc(s.name)}${s.colophon ? "</a>" : ""}</p>
+        <p>${s.colophon ? `<a class="copy-mark" href="${esc(s.colophon)}" aria-label="Copyright">&copy;</a>` : "&copy;"} ${new Date().getFullYear()} ${esc(s.name)}</p>
         <nav aria-label="Footer">${links.join("")}</nav>
       </div></div>`;
     document.body.appendChild(footer);
