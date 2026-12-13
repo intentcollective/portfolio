@@ -299,6 +299,8 @@ p, li { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; }
 .site-footer p { grid-column: 1 / span 4; }
 .site-footer nav { grid-column: span 4 / -1; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); }
 .site-footer a:hover { color: var(--fg); }
+/* Only the © turns the @’s gold, and only under the pointer, so the hidden page stays hard to find. */
+.site-footer .copy-mark:hover { color: var(--gold); }
 @media screen and (max-width: 640px) {
   .site-footer p, .site-footer nav { grid-column: 1 / -1; }
 }
