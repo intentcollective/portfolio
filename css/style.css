@@ -787,6 +787,9 @@ figcaption {
 .type-table td { border-top: 1px solid var(--line); }
 .type-table tr.type-table__cat th { font-weight: 500; color: var(--fg); padding-top: var(--s5); border-top: 2px solid var(--muted); }
 .type-table thead + tbody tr.type-table__cat:first-child th { border-top: 0; }
+/* A wider gap after the Reference column sets it apart from the free faces beside it. Space does the work, so every rule stays the same. */
+.type-table thead th:first-child, .type-table td:first-child { padding-right: var(--s6); }
+@media screen and (max-width: 640px) { .type-table thead th:first-child, .type-table td:first-child { padding-right: var(--s5); } }
 
 /* Each Google Fonts name is set in its own face. The files hold only
    the letters of the name, so all of them weigh less than one photo. */
@@ -810,6 +813,7 @@ figcaption {
 @font-face { font-family: "Specimen Noto Sans"; src: url("../fonts/specimens/noto-sans.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Alegreya"; src: url("../fonts/specimens/alegreya.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Poppins"; src: url("../fonts/specimens/poppins.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Specimen Jost"; src: url("../fonts/specimens/jost.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "Specimen Noto Serif"; src: url("../fonts/specimens/noto-serif.woff2") format("woff2"); font-display: swap; }
 .type-table .type-spec { font-size: var(--fs-body); line-height: 1.2; }
 .type-spec--eb-garamond { font-family: "Specimen EB Garamond", var(--font); }
@@ -833,6 +837,7 @@ figcaption {
 .type-spec--noto-sans { font-family: "Specimen Noto Sans", var(--font); }
 .type-spec--alegreya { font-family: "Specimen Alegreya", var(--font); }
 .type-spec--poppins { font-family: "Specimen Poppins", var(--font); }
+.type-spec--jost { font-family: "Specimen Jost", var(--font); }
 .guide-note { padding-left: var(--s4); border-left: 2px solid var(--accent); color: var(--muted); }
 .guide-alert { color: var(--accent); }
 
